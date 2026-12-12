@@ -22,8 +22,9 @@ Infra         Docker · Git · Linux (Zorin OS User)
 | Project | What it is |
 |---|---|
 | **[Cisimcik AI Lab](https://huggingface.co/cisimcik)** | Former co-founder. Collected training data and contributed to machine learning and model development for Turkish-language chat and decision models. |
-| **Cisimcik Delta** | A dataset-building platform project for people looking for datasets. |
-| **fusion** | social media manipulating content detector machine learning model calculated by myself. |
+| **[Fusion](https://github.com/yigitcancskun/fusion)** | A hybrid risk model that uses behavioral and semantic signals to detect coordinated and manipulative activity on social media. Placed 3rd in the inter-university Data League Datathon. |
+| **[Bitify](https://github.com/yigitcancskun/bitify)** | A full-stack hackathon project that visualizes fitness progress through photo-based scores and AI-generated avatars, built with Next.js, Python, and Supabase. |
+| **[Lumina](https://lumina-umber-xi.vercel.app/)** | An AI agent platform built in a 54-hour sprint to help local artisans in Turkey manage marketing and operations. |
 
 ---
 
