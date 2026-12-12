@@ -1,18 +1,11 @@
 # Yiğitcan Coşkun
 
 Statistics @ Yıldız Technical University · Istanbul  
-Data Scientist -> Machine Learning Engineer
+AI Systems Engineer
 
 ---
 
 ![Profil Görüntülenme Sayısı](https://komarev.com/ghpvc/?username=yigitcancskun&label=Profile%20views&color=0e75b6&style=flat)
-
-### What I'm doing
-
-- Data Science Intern at Mercedes-Benz Truck Finance (Turkey)
-- building cisimcik - a finetuned slm family for turkish language -
-
----
 
 ### Stack
 
@@ -28,8 +21,10 @@ Infra         Docker · Git · Linux (Zorin OS User)
 
 | Project | What it is |
 |---|---|
-| **cisimcik and cisimcik delta** | cisimcik is a finetuned slm model based on qwen3.5 9b, we are creating cisimcik delta, which is a dataset builder platform for dataset finders all around the world. |
+| **[Cisimcik AI Lab](https://huggingface.co/cisimcik)** | Former co-founder. Collected training data and contributed to machine learning and model development for Turkish-language chat and decision models. |
+| **Cisimcik Delta** | A dataset-building platform project for people looking for datasets. |
 | **fusion** | social media manipulating content detector machine learning model calculated by myself. |
+
 ---
 
 ### Numbers
