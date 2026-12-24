@@ -28,7 +28,7 @@ Backend/Infra FastAPI · Docker · Git · Linux
 
 | Role | What I did |
 |---|---|
-| **Co-founder** · [OMA AI Lab](https://huggingface.co/oma-ai-lab)<br>Dec 2026 – Present | Independent lab for building, measuring and openly sharing AI models for Turkish. |
+| **Co-founder** · [OMA AI Lab](https://huggingface.co/oma-ai-lab)<br>Dec 2026 – Present | Open-source AI lab focused on fine-tuning and benchmarking Turkish language and speech models. |
 | **Machine Learning Engineer Intern** · Mercedes-Benz Kamyon Finansman<br>Jun 2026 – Present | Built an insurance churn prediction system, from SQL/SSIS data pipelines to production scoring. |
 | **AI Engineer Intern** · MANK Yazılım<br>Apr 2026 – Jun 2026 | Worked on Turkish voice AI: a real-time voice agent prototype, TTS and G2P evaluation, and LLM selection for text normalization. |
 | **Data Analysis and BI Intern** · Otokoç Otomotiv<br>Jan 2026 – Feb 2026 | Developed Power BI dashboards for performance tracking and automated reporting. |
