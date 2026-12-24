@@ -9,10 +9,17 @@ AI Systems Engineer
 
 ### Stack
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,sklearn,fastapi,docker,git,linux&theme=dark">
+  <img alt="Python, PyTorch, scikit-learn, FastAPI, Docker, Git, Linux" src="https://skillicons.dev/icons?i=py,pytorch,sklearn,fastapi,docker,git,linux&theme=light">
+</picture>
+
 ```
-Languages     Python · SQL · C
-ML/Data       PyTorch · scikit-learn · pandas · numpy · LangChain · LangGraph
-Infra         Docker · Git · Linux (Zorin OS User)
+Voice AI      Whisper · Silero VAD · WebRTC · WebSockets
+LLM           PyTorch · Transformers · LoRA · Unsloth · vLLM · LangChain · LangGraph
+ML/Data       scikit-learn · LightGBM · CatBoost · XGBoost · pandas · numpy
+Languages     Python · SQL · R · C
+Backend/Infra FastAPI · Docker · Git · Linux
 ```
 
 ---
