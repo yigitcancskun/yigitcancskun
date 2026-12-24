@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/readme/profil.gif" width="840" alt="Pixel art landscape titled &quot;Yiğitcan Coşkun&quot;. A road runs from morning to midnight past five small worlds: a jewellery workshop for Lumina, a river that splits in two for Fusion, a screen wearing headphones by the Bosphorus for voist, an arcade cabinet for Bitify and a night studio with a doorkeeper for Suskun. A small figure walks by and each world lights up."></p>
+
 # Yiğitcan Coşkun
 
 Statistics @ Yıldız Technical University · Istanbul  
