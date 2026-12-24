@@ -17,13 +17,24 @@ Infra         Docker · Git · Linux (Zorin OS User)
 
 ---
 
-### Selected Work
+### Experience
+
+| Role | What I did |
+|---|---|
+| **Machine Learning Engineer Intern** · Mercedes-Benz Kamyon Finansman<br>Jun 2026 – Present | Built an insurance churn prediction system, from SQL/SSIS data pipelines to production scoring. |
+| **AI Engineer Intern** · MANK Yazılım<br>Apr 2026 – Jun 2026 | Worked on Turkish voice AI: a real-time voice agent prototype, TTS and G2P evaluation, and LLM selection for text normalization. |
+| **Data Analysis and BI Intern** · Otokoç Otomotiv<br>Jan 2026 – Feb 2026 | Developed Power BI dashboards for performance tracking and automated reporting. |
+| **Former Co-founder** · [Cisimcik AI Lab](https://huggingface.co/cisimcik) | Collected training data and contributed to machine learning and model development for Turkish-language chat and decision models. |
+
+---
+
+### Projects
 
 | Project | What it is |
 |---|---|
-| **[Cisimcik AI Lab](https://huggingface.co/cisimcik)** | Former co-founder. Collected training data and contributed to machine learning and model development for Turkish-language chat and decision models. |
-| **[Fusion](https://github.com/yigitcancskun/fusion)** | A hybrid risk model that uses behavioral and semantic signals to detect coordinated and manipulative activity on social media. Placed 3rd in the inter-university Data League Datathon. |
+| **[Suskun](https://github.com/yigitcancskun/suskun)** | A Turkish speech-to-text setup that reduces Whisper's made-up sentences by combining Silero VAD with an off-the-shelf Whisper variant. Clips with invented text dropped from 583 to 1 out of 600 music and noise clips. |
 | **[voist](https://github.com/yigitcancskun/voist)** | A real-time Turkish voice agent prototype for a call-center scenario, with voice activity detection, barge-in, human handoff rules and SFT/DPO dataset export. Built with FastAPI, WebRTC and Next.js. |
+| **[Fusion](https://github.com/yigitcancskun/fusion)** | A hybrid risk model that uses behavioral and semantic signals to detect coordinated and manipulative activity on social media. Placed 3rd in the inter-university Data League Datathon. |
 | **[Bitify](https://github.com/yigitcancskun/bitify)** | A full-stack hackathon project that visualizes fitness progress through photo-based scores and AI-generated avatars, built with Next.js, Python, and Supabase. |
 | **[Lumina](https://lumina-umber-xi.vercel.app/)** | An AI agent platform built in a 54-hour sprint to help local artisans in Turkey manage marketing and operations. |
 
