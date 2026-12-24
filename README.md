@@ -25,7 +25,7 @@ Infra         Docker · Git · Linux (Zorin OS User)
 | **Machine Learning Engineer Intern** · Mercedes-Benz Kamyon Finansman<br>Jun 2026 – Present | Built an insurance churn prediction system, from SQL/SSIS data pipelines to production scoring. |
 | **AI Engineer Intern** · MANK Yazılım<br>Apr 2026 – Jun 2026 | Worked on Turkish voice AI: a real-time voice agent prototype, TTS and G2P evaluation, and LLM selection for text normalization. |
 | **Data Analysis and BI Intern** · Otokoç Otomotiv<br>Jan 2026 – Feb 2026 | Developed Power BI dashboards for performance tracking and automated reporting. |
-| **Former Co-founder** · [Cisimcik AI Lab](https://huggingface.co/cisimcik) | Collected training data and contributed to machine learning and model development for Turkish-language chat and decision models. |
+| **Former Co-founder** · [Cisimcik AI Lab](https://huggingface.co/cisimcik) | Collected training data and contributed to machine learning and model development for Turkish-language chat and decision models.<br>[![cisimcik-4b downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fcisimcik%2Fcisimcik-4b&query=%24.downloads&label=cisimcik-4b&suffix=%20downloads&logo=huggingface&color=FFD21E&style=flat-square)](https://huggingface.co/cisimcik/cisimcik-4b) [![tau-4b downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2Fcisimcik%2Ftau-4b&query=%24.downloads&label=tau-4b&suffix=%20downloads&logo=huggingface&color=FFD21E&style=flat-square)](https://huggingface.co/cisimcik/tau-4b) |
 
 ---
 
@@ -55,3 +55,8 @@ Infra         Docker · Git · Linux (Zorin OS User)
 🌐 [yigitcancoskun.com](https://yigitcancoskun.com) · 💼 [LinkedIn](https://linkedin.com/in/yigitcancoskun)
 
 ---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yigitcancskun/yigitcancskun/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/yigitcancskun/yigitcancskun/output/github-contribution-grid-snake.svg">
+</picture>
