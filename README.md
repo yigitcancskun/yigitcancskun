@@ -53,8 +53,6 @@ Backend/Infra FastAPI · Docker · Git · Linux
 - 🚀 **Top 4** — Techstars Startup Weekend, project, technical and design lead
 - 🎓 **3.11 / 4.00 GPA** — B.Sc. Statistics
 
----
-
 ### Links
 
 🌐 [yigitcancoskun.com](https://yigitcancoskun.com) · 💼 [LinkedIn](https://linkedin.com/in/yigitcancskun)
