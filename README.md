@@ -35,7 +35,7 @@ Backend/Infra FastAPI · Docker · Git · Linux
 
 | Project | What it is |
 |---|---|
-| **[Suskun](https://github.com/yigitcancskun/suskun)** | A Turkish speech-to-text setup that reduces Whisper's made-up sentences by combining Silero VAD with an off-the-shelf Whisper variant. Clips with invented text dropped from 583 to 1 out of 600 music and noise clips. |
+| **[Suskun](https://github.com/oma-ai-lab/suskun)** | A Turkish speech-to-text setup that reduces Whisper's made-up sentences by combining Silero VAD with an off-the-shelf Whisper variant. Clips with invented text dropped from 583 to 1 out of 600 music and noise clips. |
 | **[voist](https://github.com/yigitcancskun/voist)** | A real-time Turkish voice agent prototype for a call-center scenario, with voice activity detection, barge-in, human handoff rules and SFT/DPO dataset export. Built with FastAPI, WebRTC and Next.js. |
 | **[Fusion](https://github.com/yigitcancskun/fusion)** | A hybrid risk model that uses behavioral and semantic signals to detect coordinated and manipulative activity on social media. Placed 3rd in the inter-university Data League Datathon. |
 | **[Bitify](https://github.com/yigitcancskun/bitify)** | A full-stack hackathon project that visualizes fitness progress through photo-based scores and AI-generated avatars, built with Next.js, Python, and Supabase. |
