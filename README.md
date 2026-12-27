@@ -2,6 +2,7 @@
 
 Statistics @ Yıldız Technical University · Istanbul  
 AI Engineer
+Data Science Intern @ Mercedes-Benz Kamyon Finansman 
 
 ---
 
